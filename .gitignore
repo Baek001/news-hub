@@ -1,0 +1,13 @@
+# 파이썬 가상환경과 캐시 (requirements.txt로 다시 만든다)
+.venv/
+__pycache__/
+*.pyc
+
+# 비밀값
+.env
+.env.*
+!.env.example
+
+# 웹(Next.js)
+node_modules/
+.next/
